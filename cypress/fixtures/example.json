@@ -1,0 +1,9 @@
+{
+  "user_name_field": "[name='username']",
+  "password_field": "[name='password']",
+  "login_button": ".oxd-button",
+  "dashboard_header": ".oxd-topbar-header-title",
+  "dashboard_menu": ":nth-child(8) > .oxd-main-menu-item > .oxd-text",
+  "userName": "Admin",
+  "password": "admin123"
+}
