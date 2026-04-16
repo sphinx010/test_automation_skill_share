@@ -1,10 +1,31 @@
-# Cypress Tutorial: 2026-04-07
+# Cypress Tutorials
 
-## Topic: Advanced Cypress Fundamentals & Data Decoupling
+## 2026-04-16: Network Interception & Negative Testing (Today's Session)
 
-This workspace serves as a repository for daily/weekly Cypress automation tutorials. Today's session focused on transitioning from basic, hardcoded tests to a production-grade, decoupled architecture.
+### Objective Concepts Covered
+
+#### 1. Network Interception (`cy.intercept`)
+- **Purpose**: Monitoring and validating backend API calls without mocking (E2E) or with stubbing.
+- **Usage**: Used `cy.intercept('POST', '**/auth/login')` to capture authentication requests.
+- **Verification**: Leveraged `cy.wait('@alias')` and `.then()` to perform deep assertions on the `interception.response` object.
+
+#### 2. Negative Path Testing
+- **Invalid Login**: Validated that the system correctly handles incorrect credentials by checking for a `401 Unauthorized` status code and a visible error message.
+- **Forgot Password**: Tested the end-to-end flow of password resets, ensuring the correct API endpoint is triggered and success messages are displayed.
+
+#### 3. Robust Test Sequencing
+- **The "Wait-First" Pattern**: Learned that `cy.wait()` should occur immediately after the action (like a click) but *before* UI assertions. This prevents "race conditions" where Cypress checks for an element before the server has responded.
+- **Status Code Assertions**: Ensured tests fail explicitly if the backend returns an unexpected error code, making debugging much faster.
+
+#### 4. Pattern Matching & Globbing
+- **Dynamic Matching**: Used `**` glob patterns in intercepts (e.g., `**${auth_values.login_endpoint}`) to ensure robust matching even if the base URL or index path changes.
+
+#### 5. Environment & Performance
+- **Timeout Management**: Updated `defaultCommandTimeout` in `cypress.config.js` to **10,000ms** to account for potential latency in the demo environment.
 
 ---
+
+## 2026-04-07: Advanced Cypress Fundamentals & Data Decoupling
 
 ### Objective Concepts Covered
 

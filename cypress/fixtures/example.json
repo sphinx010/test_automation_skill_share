@@ -4,6 +4,17 @@
   "login_button": ".oxd-button",
   "dashboard_header": ".oxd-topbar-header-title",
   "dashboard_menu": ":nth-child(8) > .oxd-main-menu-item > .oxd-text",
-  "userName": "Admin",
-  "password": "admin123"
+  "login_endpoint": "auth/login",
+  "invalid_username": "admin",
+  "invalid_password": "[PASSWORD]",
+  "invalid_error_message": "Invalid credentials",
+  "forgot_password_link": ".orangehrm-login-forgot > .oxd-text",
+  "forget_password_endpoint": "/auth/requestResetPassword",
+  "forget_password_success_endpoint": "sendPasswordReset",
+  "forget_password_submit_button": ".oxd-button--secondary",
+  "cancel_button": ".oxd-button--ghost",
+  "forget_password_text_component": ".oxd-text--h6",
+  "forget_password_userName_field": "[name='username']",
+  "forget_password_text": "Reset Password",
+  "forget_password_success_message": "Reset Password link sent successfully"
 }
